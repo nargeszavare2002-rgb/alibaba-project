@@ -5,6 +5,41 @@
 @import "flowbite/src/themes/default";
 @plugin "flowbite/plugin";
 @source "../node_modules/flowbite";
+&::-webkit-scrollbar {
+  width: 13px;
+}
+&::-webkit-scrollbar-track {
+  background: #fbfbfb;
+}
+&::-webkit-scrollbar-thumb {
+  background: #888888;
+  border-radius: 6px;
+  border: 3px solid #fbfbfb;
+  background-clip: padding-box;
+  &:hover {
+    background: #5c5c5c;
+  }
+}
+&::-webkit-scrollbar-button:single-button:vertical:decrement {
+  background-color: #fbfbfb;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='9' viewBox='0 0 12 9'%3E%3Cpath d='M1 8 L6 1 L11 8 Z' fill='%23888888' stroke='%23888888' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+&::-webkit-scrollbar-button:single-button:vertical:increment {
+  background-color: #fbfbfb;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='9' viewBox='0 0 12 9'%3E%3Cpath d='M1 1 L11 1 L6 8 Z' fill='%23888888' stroke='%23888888' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+&::-webkit-scrollbar-button:single-button:vertical:decrement:hover {
+  background-color: #fbfbfb;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='9' viewBox='0 0 12 9'%3E%3Cpath d='M1 8 L6 1 L11 8 Z' fill='%235c5c5c' stroke='%235c5c5c' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+&::-webkit-scrollbar-button:single-button:vertical:increment:hover {
+  background-color: #fbfbfb;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='9' viewBox='0 0 12 9'%3E%3Cpath d='M1 1 L11 1 L6 8 Z' fill='%235c5c5c' stroke='%235c5c5c' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
 .menu-item {
   &::before {
     content: "";
